@@ -1,6 +1,9 @@
-# Step by Step Guide to the Bicycle Workshop Application
+# This sample is not supported anymore. Please find the up-to-date sample here: https://github.com/cuba-platform/workshop
+
+
+## Step by Step Guide to the Bicycle Workshop Application
 This Hands-on-Lab covers basic and most used features of the CUBA Platform, including development approach and runtime features of the platform. It will learn you how to accelerate development of enterprise applications, taking bicycle workshop system as an example. 
-## Content
+### Content
 1. [FUNCTIONAL SPECIFICATION](Functional-specification)
 1. [CREATING A NEW PROJECT](Creating-a-new-project)
 1. [DEFINING DATA MODEL AND CREATING THE DATABASE](Defining-data-model-and-creating-the-database)
